@@ -3,5 +3,5 @@
 #### Move it somewhere else if you need the log.
 
 # Run
-#### python main.py 
+#### `python main.py `
 
